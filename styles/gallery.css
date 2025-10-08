@@ -1,0 +1,190 @@
+/*Importing Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+/*Animation that makes the header slidedown and be visible*/
+@keyframes slidedown{
+    0%{
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+header{
+    text-align: center;
+}
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap:20px;
+    font-family: 'inter', sans-serif;
+    border-top: 2px solid black;
+    padding:20px 20px;
+    margin-top: 50px;
+    color:white;
+    background-color: rgba(0,0,0,0.3);
+ }
+ .footer1, .links, .contacts{
+     text-align: center;
+     padding:10px;
+     flex:1 1 250px;
+ }
+ .footer1 p{
+     margin:5px 0;
+     text-align: center;
+     font-size:14px;
+     font-family: 'inter', sans-serif;
+ }
+ .contacts h3, .links h3{
+     margin-bottom:10px;
+     color:white;
+     font-family:"Playfair Display", sans-serif;
+     font-weight: 15px;
+ }
+ .contacts ul li, .links ul li{
+     display: inline-block;
+ }
+.contacts img{
+    width:25px;
+    transition: opacity .25s linear;
+}
+
+header nav{
+    position: fixed;   
+    top: 0;             
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 5px 0;
+    animation: slidedown 1s ease-out;
+    color:white;
+    background-color: rgba(0,0,0,0.3);
+}
+body{
+    padding-top: 10px;
+    min-height: 100vh;
+    background-image: url(../images/Food3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: "Inter","Playfair Display", serif;
+    font-size: medium;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;
+    text-transform: none;
+
+}
+/*Dark overlay effect on background*/
+body::before{
+    content:"";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color: rgba(0,0,0,0.7);
+    z-index: -1;
+}
+p{
+    color:white;
+    text-align: center;
+    font-family:"playfair Display", serif;
+}
+h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+    letter-spacing: 1px;
+    margin-top: 60px;
+}
+h2{
+    text-align: center;
+    color: white;
+    font-family: "inter",serif;
+}
+figcaption{
+    text-align: left;
+    color:white;
+    font-family: "Inter", serif;
+}
+/*grid layout with 4 columns*/
+.gallery{
+    display:grid;
+    gap: 10px;
+    grid-template-columns: repeat(4,1fr);
+    padding: 20px;
+    margin: 20px;
+}
+.gallery img{
+    width: 300px;
+    height: 300px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.6);
+}
+/*scales up when hover*/
+.gallery img:hover{
+    transform: scale(1.05) rotate(2deg);
+    transition: transform 0.3s ease;
+}
+/*Styling Links*/
+a{
+    transition: background-color 0.3s ease;
+}
+a:link{
+    color: white;
+    text-decoration: none;
+}
+a:visited{
+    color:lightgray;
+}
+a:hover{
+    color: antiquewhite;
+    text-decoration: underline;
+    background-color: black;
+}
+a:active{
+    color:whitesmoke;
+}
+
+/*Mobile view*/
+@media screen and (max-width: 600px){
+    .gallery{
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 10px;
+        margin: 10px;
+    }
+    .gallery img{
+        width: 100%;
+        height: auto;
+    }
+    h1, h2{
+        font-size: 1.2rem;
+    }
+    p, figcaption{
+        font-size: 1rem;
+    }
+}
+/*Tablet view*/
+@media screen and (max-width: 1024px){
+    .gallery{
+        grid-template-columns: repeat(2,1fr);
+        gap: 15px;
+        padding: 15px;
+    }
+    .gallery img{
+        width: 100%;
+        height: auto;
+    }   
+}

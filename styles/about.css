@@ -1,0 +1,228 @@
+/*Importing Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+/*Animation that makes the header slidedown and be visible*/
+@keyframes slidedown{
+    0%{
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+}
+header nav{
+    position: fixed;   
+    top: 0;             
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 5px 0;
+    animation: slidedown 1s ease-out;
+    color:white;
+    background-color: rgba(0,0,0,0.3);/*semi transparent dark background*/
+}
+header{
+    text-align: center;
+}
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap:20px;
+    font-family: 'inter', sans-serif;
+    border-top: 2px solid black;
+    padding:20px 20px;
+    margin-top: 50px;
+    color:white;
+    background-color: rgba(0,0,0,0.3);
+ }
+ .footer1, .links, .contacts{
+     text-align: center;
+     padding:10px;
+     flex:1 1 250px;
+ }
+ .footer1 p{
+     margin:5px 0;
+     text-align: center;
+     font-size:14px;
+     color:white;
+ }
+ .contacts h3, .links h3{
+     margin-bottom:10px;
+     color:white;
+     font-family:"Playfair Display", sans-serif;
+     font-weight: 15px;
+ }
+ .contacts ul li, .links ul li{
+     display: inline-block;
+ }
+.contacts img{
+    width:25px;
+    transition: opacity .25s linear;
+}
+body{
+    padding-top: 10px;
+    min-height: 100vh;
+    background-image: url(../images/Food3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: "Inter",sans-serif;
+    font-size: medium;
+    font-weight: 400;
+    line-height: 1.6;
+    text-transform: none;
+}
+/*Dark overlay effect on background*/
+body::before{
+    content:"";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+/*h1 is goldish glowing text */
+h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+    letter-spacing: 1px;
+    margin-top: 60px;
+}
+h2{
+    color:white;
+    text-align: center;
+    font-family:"playfair display",serif;
+    font-weight: 700;
+    margin:40px;
+}
+p{
+    text-align: center;
+    color:black;
+    font-family:"inter", sans-serif;
+    font-weight: 500;
+}
+/*Semi transparent white background with rounded corner text box*/
+.text-box{
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 10px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+}
+/*Styling the Lists and Recipe sections*/
+.My-Lists{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 30px;
+    border-radius: 20px;
+    font-family: "Inter", serif;
+}
+/*the flex container*/
+.Box{
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-family: "Inter", serif;
+}
+.My-Recipe{
+    flex:1;
+    width: 30%;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 10px;
+    padding: 25px;
+    text-align: left;
+    border-radius: 20px;
+    font-family: "Inter", serif;
+}
+/*unordered list with square bullet point*/
+ul{
+    list-style-type: square;
+}
+/*Styling Links*/
+a{
+    transition: background-color 0.3s ease;
+}
+a:link{
+    color: white;
+    text-decoration: none;
+}
+a:visited{
+    color:lightgray;
+}
+a:hover{
+    color: antiquewhite;
+    text-decoration: underline;
+    background-color:rgba(0,0,0,0.6);
+}
+a:active{
+    color:whitesmoke;
+}
+/*Mobile view*/
+@media screen and (max-width: 600px){
+    .text-box{
+        width: 90%;
+        padding: 15px;
+        margin: 30px auto;
+    }
+    .My-Recipe{
+        width: 100%;
+        padding: 10px;
+    }
+    .My-Recipe img{
+        width: 100%;
+        height: auto;
+    }
+    .My-Lists{
+        width: 100%;
+        gap:10px;
+        padding: 15px;
+    }
+    h1,h2 {
+        font-size: 1.5em;
+    }
+    p{
+        font-size: 0.9rem;
+    }
+    footer{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/*Tablet view*/
+@media screen and (max-width: 1024px) {
+    .Box {
+        flex-direction: column;
+        gap: 15px;
+        justify-content: center;
+    }
+    .My-Recipe{
+        width: 80%;
+    }
+    .My-Lists{
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+    }
+
+}   
