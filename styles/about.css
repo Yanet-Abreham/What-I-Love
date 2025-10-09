@@ -18,7 +18,7 @@
     
 }
 header nav{
-    position: fixed;   
+    position: static;   
     top: 0;             
     left: 0;
     width: 100%;
@@ -48,7 +48,6 @@ footer{
  .footer1, .links, .contacts{
      text-align: center;
      padding:10px;
-     flex:1 1 250px;
  }
  .footer1 p{
      margin:5px 0;
@@ -70,7 +69,6 @@ footer{
     transition: opacity .25s linear;
 }
 body{
-    padding-top: 10px;
     min-height: 100vh;
     background-image: url(../images/Food3.jpg);
     background-repeat: no-repeat;
@@ -187,7 +185,7 @@ a:active{
     }
     .My-Recipe{
         width: 100%;
-        padding: 10px;
+        padding: 30px;
     }
     .My-Recipe img{
         width: 100%;

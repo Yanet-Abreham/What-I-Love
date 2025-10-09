@@ -18,7 +18,7 @@
     
 }
 header nav{
-    position: fixed;   
+    position: static;   
     top: 0;             
     left: 0;
     width: 100%;       
@@ -70,7 +70,6 @@ footer{
     transition: opacity .25s linear;
 }
 body{
-    padding-top: 10px;
     min-height: 100vh;
     background-image: url(../images/Food3.jpg);
     background-repeat: no-repeat;
@@ -149,7 +148,6 @@ a:active{
 /*Mobile view*/
 @media screen and (max-width: 600px){
     .textbox{
-        width: 90%;
         padding: 15px;
         margin: 30px auto;
     }
@@ -165,12 +163,12 @@ a:active{
 /*Tablet view*/
 @media screen and (max-width: 1024px){
     .textbox{
-        width:60%;
-        padding: 20px;
+        width:80%;
+        padding: 24px;
         margin:40px auto;
     }
     input, textarea{
-        width:80%;
+        box-sizing: border-box;
     }
     h1, p{
         font-size: 1.2rem;
